@@ -28,7 +28,7 @@ export const campuses = [
     classes: 'Pre-primary to Class VIII',
     description:
       'Focused on strong foundational learning, fostering curiosity, creativity and skill development in a student-friendly atmosphere.',
-    mapQuery: 'Govind Nagar, Mahmoorganj, Varanasi',
+    mapQuery: 'Disha Convent School, Opposite Grand Palace, Near Padmini Hotel, Govind Nagar, Mahmoorganj, Varanasi, Uttar Pradesh 221010',
   },
   {
     name: 'Marhauli Branch',
@@ -36,7 +36,8 @@ export const campuses = [
     classes: 'Up to Class XII',
     description:
       'Set in the serene surroundings of Varanasi Enclave, offering advanced academic training and comprehensive college preparation.',
-    mapQuery: 'Varanasi Enclave, Marauli Road, Varanasi',
+    //mapQuery: 'Varanasi Enclave, Marauli Road, Varanasi',
+    mapQuery: 'Disha Convent School, Varanasi Enclave Colony, Marauli Road, Manduadih, Varanasi, UP 221108',
   },
 ]
 

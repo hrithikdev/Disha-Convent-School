@@ -49,7 +49,7 @@ export default function ContactPage() {
                 <Clock className="mt-1 size-5 shrink-0 text-primary" aria-hidden="true" />
                 <span className="flex flex-col gap-1">
                   <span className="font-semibold">Meeting the Principal</span>
-                  <span className="text-muted-foreground">9:00 AM – 10:00 AM, with prior appointment</span>
+                  <span className="text-muted-foreground">09:00 AM – 10:00 AM, with prior appointment</span>
                 </span>
               </li>
               {campuses.map((c) => (
