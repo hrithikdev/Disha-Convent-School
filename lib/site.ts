@@ -24,7 +24,7 @@ export const navLinks = [
 export const campuses = [
   {
     name: 'Mahmoorganj Branch',
-    address: 'Govind Nagar, Mahmoorganj, Varanasi',
+    address: 'Near Padmini Hotel, Govind Nagar, Mahmoorganj, Varanasi, Uttar Pradesh 221010',
     classes: 'Pre-primary to Class VIII',
     description:
       'Focused on strong foundational learning, fostering curiosity, creativity and skill development in a student-friendly atmosphere.',
@@ -32,7 +32,7 @@ export const campuses = [
   },
   {
     name: 'Marhauli Branch',
-    address: 'Varanasi Enclave, Marauli Road, Varanasi',
+    address: 'Lane No. 1, Varanasi Enclave, Marauli Road, Varanasi, Uttar Pradesh 221108',
     classes: 'Up to Class XII',
     description:
       'Set in the serene surroundings of Varanasi Enclave, offering advanced academic training and comprehensive college preparation.',
